@@ -1,0 +1,50 @@
+{
+  "name": "bahn-bestpreis-finder",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "description": "Lokales CLI zum Finden der besten DB-Bahnverbindung (Rundreise-Bestpreis) über einen flexiblen Zeitraum",
+  "keywords": [
+    "deutsche-bahn",
+    "db",
+    "bestpreis",
+    "bahn",
+    "cli",
+    "train",
+    "fares",
+    "db-vendo-client"
+  ],
+  "author": "Arzeg",
+  "homepage": "https://github.com/Arzeg/DB-Bestpreis-Finder#readme",
+  "repository": {
+    "type": "git",
+    "url": "github:Arzeg/DB-Bestpreis-Finder"
+  },
+  "bugs": {
+    "url": "https://github.com/Arzeg/DB-Bestpreis-Finder/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "bahn-bestpreis": "dist/cli/index.js",
+    "bahnhof-id": "dist/cli/find-id.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "find-id": "node dist/cli/find-id.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "db-vendo-client": "6.10.11"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3"
+  }
+}

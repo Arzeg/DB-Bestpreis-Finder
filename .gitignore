@@ -1,0 +1,33 @@
+# Abhängigkeiten
+node_modules/
+
+# Build-Artefakte (mit `npm run build` reproduzierbar)
+dist/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Lokaler Claude-Code-/Tool-Kram (privat, nicht teilen)
+.claude/settings.local.json
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Umgebungs-/Geheimnis-Dateien (falls je welche dazukommen)
+.env
+.env.*
+
+# Lokaler Cache, falls je ins Projekt gelegt (normal liegt er unter ~/.cache)
+.cache/
